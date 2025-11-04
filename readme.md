@@ -31,7 +31,7 @@ The goal of this project is to derive actionable insights on vendor efficiency, 
 - **MySQL** – For database management, querying, and data transformation  
 - **Power BI Desktop** – For building interactive dashboards  
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, SQLAlchemy  
-- **Environment:** Jupyter Notebook & VS Code
+- **Environment:** VS Code & MySQL
 
 ---
 
